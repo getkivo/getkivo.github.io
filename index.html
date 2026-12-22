@@ -1,16 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kivo</title>
-<link rel="stylesheet" href="legal/style.css">
-</head>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kivo — Plans with Friends</title>
+<meta name="description" content="Turn a group chat into a night out. Make plans, vote, play games and share photos with your crew on Kivo for iPhone.">
+<meta name="apple-itunes-app" content="app-id=6847854329">
+<meta name="theme-color" content="#2b33ff">
+<link rel="icon" href="k.png"><link rel="apple-touch-icon" href="k.png">
+<link rel="preload" href="BricolageGrotesque.ttf" as="font" crossorigin>
+<link rel="stylesheet" href="kivo.css"></head>
 <body>
-<main>
-<h1>Kivo</h1>
-<p>Plans, crews and games with your friends.</p>
-<nav><a href="legal/privacy.html">Privacy Policy</a><a href="legal/terms.html">Terms of Use</a><a href="legal/community.html">Community Rules</a><a href="support.html">Support</a></nav>
-</main>
-</body>
-</html>
+<header><nav><a class="logo" href="./" aria-label="Kivo home">kivo</a>
+<div class="links"><a href="#inside">How it works</a><a href="https://getkivo.github.io/support.html">Support</a></div>
+<a class="button small" href="https://apps.apple.com/app/id6847854329">Get Kivo</a></nav>
+<div class="hero">
+<div class="copy"><h1>See you<br>at <span>seven.<svg viewBox="0 0 340 34" aria-hidden="true"><path d="M6 28Q157 -2 334 14Q204 7 120 26" fill="none" stroke="#ffda59" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></span></h1>
+<p>Pick a place, get a headcount and play a few rounds while you wait. One group chat for the whole night.</p>
+<div class="actions"><a class="button" href="https://apps.apple.com/app/id6847854329">Download for iPhone</a><a class="scan" href="#get"><img src="qr.svg" alt="">Scan to get Kivo</a></div>
+</div>
+<div class="duo" aria-label="Kivo app preview" role="group">
+<div class="phone plan" role="img" aria-label="A birthday plan with RSVPs and a schedule in Kivo"></div>
+<div class="phone drop" role="img" aria-label="A rooftop photo shared with the Park crew"></div>
+<svg class="spark" aria-hidden="true" viewBox="0 0 100 100"><path d="M50 6v88M6 50h88M18 18l64 64M18 82l64-64" stroke="#ffda59" stroke-width="13" stroke-linecap="round"/></svg>
+</div></div></header>
+<main><section id="inside">
+<div><h2>From “who’s free?”<br>to “I’m here.”</h2>
+<details open name="tour" data-key="plan"><summary>Make the plan</summary><p>Mark yourself free tonight. Run a poll in the chat, then put the time, place and RSVPs together so nobody has to scroll back.</p></details>
+<details name="tour" data-key="play"><summary>Play while you wait</summary><p>Someone’s running late? Challenge a friend to Cup pong, test the group with trivia or start a round of Word duel.</p></details>
+<details name="tour" data-key="drop"><summary>Share a drop</summary><p>Send a photo to the crews you choose. Friends can react, and the drop disappears after 24 hours.</p></details>
+</div><figure><div class="phone plan" role="img" aria-label="Kivo plan with times and RSVPs"></div><figcaption>Preview of Kivo 1.2</figcaption></figure>
+</section>
+<section id="get"><div><h2>Who’s in?</h2><p>Get Kivo on your iPhone and invite your crew.</p><a class="button" href="https://apps.apple.com/app/id6847854329">View on the App Store</a></div><a class="qr" href="https://apps.apple.com/app/id6847854329"><img src="qr.svg" width="184" height="184" alt="Scan to open Kivo on the App Store"></a></section></main>
+<footer><b class="logo">kivo</b><a href="https://getkivo.github.io/support.html">Support</a><a href="https://getkivo.github.io/legal/privacy.html">Privacy</a><a href="https://getkivo.github.io/legal/terms.html">Terms</a><a href="https://getkivo.github.io/legal/community.html">Community</a></footer>
+<script>
+const photo=document.querySelector('figure .phone');
+for(const item of document.querySelectorAll('details'))item.addEventListener('toggle',()=>{
+ if(!item.open)return;
+ photo.className='phone '+item.dataset.key;
+ photo.setAttribute('aria-label',item.querySelector('summary').textContent+' in Kivo');
+});
+</script></body></html>
