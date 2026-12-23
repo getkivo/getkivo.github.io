@@ -23,14 +23,47 @@ h1 svg{position:absolute;width:101%;left:0;top:89%}
 .copy p{font-size:clamp(19px,1.62vw,24px);max-width:20em;margin:45px 0 32px;line-height:1.36}
 .scan{gap:10px;font-size:16px}.scan img{width:34px;border-radius:6px}
 .duo{width:100%;aspect-ratio:1.04;position:relative}
-.phone{aspect-ratio:123/268;width:43%;background-size:135% auto;background-repeat:no-repeat;border-radius:17% / 8%;box-shadow:0 0 0 4px #171719,0 26px 38px -14px #0006}
-.plan{background-image:url(plan.png);background-position:50% 88%}
-.drop{background-image:url(drop.png);background-position:50% 88%}
-.play{background-image:url(play.png);background-position:50% 88%}
+/* Match the iPhone 15 Pro Max capture, including its status-bar and home-indicator insets. */
+.phone{
+  position:relative;
+  width:43%;
+  aspect-ratio:430/932;
+  border-radius:13% / 6%;
+  background:#0a0a0a center 86.3% / 135.14% auto no-repeat;
+  box-shadow:0 0 0 4px #0c0c0e,0 0 0 5px #585861,0 0 0 6px #1f1f23,0 26px 38px -14px #0006;
+}
+/* The simulator leaves the hardware out. Keep the pill and lens in screen coordinates
+   so they scale and rotate with both hero devices and the feature tour. */
+.phone::before{
+  content:"";
+  position:absolute;
+  top:1.2%;
+  left:35.5%;
+  width:29%;
+  height:4%;
+  border-radius:999px;
+  background:radial-gradient(circle at 85% 50%,#26293d 0.9%,#101322 2%,#080912 4.2%,#000 5.1%);
+  box-shadow:0 0 0 1px var(--island-edge,#fff2);
+  pointer-events:none;
+}
+.phone::after{
+  content:"";
+  position:absolute;
+  left:34%;
+  bottom:.9%;
+  width:32%;
+  height:.5%;
+  background:#fffc;
+  border-radius:999px;
+  pointer-events:none;
+}
+.plan{background-image:url(plan.png);background-position:50% 78.1%;--island-edge:transparent}
+.drop{background-image:url(drop.png)}
+.play{background-image:url(play.png)}
 .duo .phone{position:absolute}
 .duo .plan{left:9%;top:1%;transform:rotate(-9deg)}
 .duo .drop{right:3%;top:8%;transform:rotate(9deg)}
-.spark{position:absolute;width:16%;right:0;top:-3%;transform:rotate(13deg)}
+.spark{position:absolute;width:16%;right:-3%;top:-5%;transform:rotate(13deg)}
 h2{font-size:clamp(48px,5.6vw,84px);line-height:.98}
 #inside{padding:110px 0;gap:6%}
 #inside h2{margin-bottom:53px}
@@ -54,7 +87,5 @@ footer{padding:42px 0;font-size:16px}
 @media(prefers-reduced-motion:reduce){.button{transition:none}}
 .logo,h1,h2,summary{font-optical-sizing:none;letter-spacing:-.032em}
 h1{letter-spacing:-.036em;word-spacing:.04em}
-.plan{background-position:50% 78%}
-.play,.drop{background-position:50% 86%}
 @media(max-width:740px){.copy p{margin-top:36px}}
 .logo,h1,h2,summary{letter-spacing:-.012em}
