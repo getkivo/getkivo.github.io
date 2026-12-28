@@ -1,0 +1,25 @@
+{
+ "applinks": {
+  "details": [
+   {
+    "appIDs": [
+     "US537A5JXU.com.kivoapp.kivo"
+    ],
+    "components": [
+     {
+      "/": "/join"
+     },
+     {
+      "/": "/join/"
+     },
+     {
+      "/": "/add"
+     },
+     {
+      "/": "/add/"
+     }
+    ]
+   }
+  ]
+ }
+}
