@@ -1,41 +1,31 @@
 <!doctype html>
 <html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kivo — Plans with Friends</title>
-<meta name="description" content="Turn a group chat into a night out. Make plans, vote, play games and share photos with your crew on Kivo for iPhone.">
-<meta name="apple-itunes-app" content="app-id=6847854329">
-<meta name="theme-color" content="#2b33ff">
-<link rel="icon" href="k.png"><link rel="apple-touch-icon" href="k.png">
-<link rel="preload" href="BricolageGrotesque.ttf" as="font" crossorigin>
-<link rel="stylesheet" href="kivo.css?v=2"></head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kivo. Go be somewhere.</title>
+<meta name="description" content="Kivo gets your friends off their phones and out the door. See who's free, make the plan, settle it with a game. Free for iPhone.">
+<meta name="apple-itunes-app" content="app-id=6847854329"><meta name="theme-color" content="#05060d">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Kivo"><meta property="og:title" content="Go be somewhere."><meta property="og:description" content="Kivo gets your friends off their phones and out the door."><meta property="og:image" content="https://getkivo.github.io/card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="k.png"><link rel="apple-touch-icon" href="k.png"><link rel="preload" as="image" href="img/cold.jpg">
+<link rel="stylesheet" href="kivo.css?v=4"></head>
 <body>
-<header><nav><a class="logo" href="./" aria-label="Kivo home">kivo</a>
-<div class="links"><a href="#inside">How it works</a><a href="https://getkivo.github.io/support.html">Support</a></div>
-<a class="button small" href="https://apps.apple.com/app/id6847854329">Get Kivo</a></nav>
-<div class="hero">
-<div class="copy"><h1>See you<br>at <span>seven.<svg viewBox="0 0 340 34" aria-hidden="true"><path d="M6 28Q157 -2 334 14Q204 7 120 26" fill="none" stroke="#ffda59" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></span></h1>
-<p>Pick a place, get a headcount and play a few rounds while you wait. One group chat for the whole night.</p>
-<div class="actions"><a class="button" href="https://apps.apple.com/app/id6847854329">Download for iPhone</a><a class="scan" href="#get"><img src="qr.svg" alt="">Scan to get Kivo</a></div>
-</div>
-<div class="duo" aria-label="Kivo app preview" role="group">
-<div class="phone plan" role="img" aria-label="A birthday plan with RSVPs and a schedule in Kivo"></div>
-<div class="phone drop" role="img" aria-label="A rooftop photo shared with the Park crew"></div>
-<svg class="spark" aria-hidden="true" viewBox="0 0 100 100"><path d="M50 6v88M6 50h88M18 18l64 64M18 82l64-64" stroke="#ffda59" stroke-width="13" stroke-linecap="round"/></svg>
-</div></div></header>
-<main><section id="inside">
-<div><h2>From “who’s free?”<br>to “I’m here.”</h2>
-<details open name="tour" data-key="plan"><summary>Make the plan</summary><p>Mark yourself free tonight. Run a poll in the chat, then put the time, place and RSVPs together so nobody has to scroll back.</p></details>
-<details name="tour" data-key="play"><summary>Play while you wait</summary><p>Someone’s running late? Challenge a friend to Cup pong, test the group with trivia or start a round of Word duel.</p></details>
-<details name="tour" data-key="drop"><summary>Share a drop</summary><p>Send a photo to the crews you choose. Friends can react, and the drop disappears after 24 hours.</p></details>
-</div><figure><div class="phone plan" role="img" aria-label="Kivo plan with times and RSVPs"></div><figcaption>Preview of Kivo 1.2</figcaption></figure>
-</section>
-<section id="get"><div><h2>Who’s in?</h2><p>Get Kivo on your iPhone and invite your crew.</p><a class="button" href="https://apps.apple.com/app/id6847854329">View on the App Store</a></div><a class="qr" href="https://apps.apple.com/app/id6847854329"><img src="qr.svg" width="184" height="184" alt="Scan to open Kivo on the App Store"></a></section></main>
-<footer><b class="logo">kivo</b><a href="https://getkivo.github.io/support.html">Support</a><a href="https://getkivo.github.io/legal/privacy.html">Privacy</a><a href="https://getkivo.github.io/legal/terms.html">Terms</a><a href="https://getkivo.github.io/legal/community.html">Community</a></footer>
-<script>
-const photo=document.querySelector('figure .phone');
-for(const item of document.querySelectorAll('details'))item.addEventListener('toggle',()=>{
- if(!item.open)return;
- photo.className='phone '+item.dataset.key;
- photo.setAttribute('aria-label',item.querySelector('summary').textContent+' in Kivo');
-});
-</script></body></html>
+<nav><a class="logo x" href="./" aria-label="Kivo home">kivo</a><a class="get" href="https://apps.apple.com/app/id6847854329">Get the app</a></nav>
+<main>
+<section class="hero" id="hero">
+<img class="crowd cold" src="img/cold.jpg" alt="Four friends with their arms around each other, seen as cold blue heat pictures">
+<div class="lens"><img class="crowd" src="img/hot.jpg" alt=""></div><div class="rim"></div><div class="shade"></div>
+<h1 class="w">Go be<br>somewhere.</h1></section>
+<section class="hours pad"><img src="img/rows.jpg" alt="" loading="lazy"><div><h2 class="w">4.8 hours<br>a day.</h2>
+<p class="lead">That's the average American teenager on social media. From 13 to 18 it adds up to one whole year of your life, day and night.</p>
+<p class="small"><a href="https://news.gallup.com/poll/512576/teens-spend-average-hours-social-media-per-day.aspx">Gallup, 2023</a>. 4.8 hours × 365 days × 5 years = 365 full days.</p></div></section>
+<section class="out"><h2>Get<br>out.</h2></section>
+<section class="walk"><img src="img/walk.jpg" alt="Two friends walking, glowing warm" loading="lazy"><h2>…of the house.</h2></section>
+<section class="pad"><div class="two"><div class="phone"><img src="img/shot-home.jpg" width="1179" height="2556" loading="lazy" alt="Tonight in Kivo: the next plan and which friends are free"></div>
+<div><h2 class="m">See who's<br>warm.</h2><p class="lead">Tap once when you're free and your friends see you glowing. Somebody says rooftop, everybody says yes, and you're out the door before anyone opens another app.</p></div></div></section>
+<section class="pad"><div class="two flip"><div><h2 class="m">Settle it<br>like adults.</h2><p class="lead">Most likely to. Imposter. Cup pong. More than a dozen ways to ruin a friendship, right in the chat.</p></div>
+<div class="phone"><img src="img/shot-game.jpg" width="1179" height="2556" loading="lazy" alt="Most likely to in Kivo: everyone votes on a face"></div></div></section>
+<section class="last"><img src="img/drops.jpg" alt="" loading="lazy"><h2 class="w">It takes two.</h2>
+<a class="get big" href="https://apps.apple.com/app/id6847854329">Get Kivo, bring someone</a><p>Free. All of it. For iPhone, ages 13 and up.</p><a class="qr" href="https://apps.apple.com/app/id6847854329"><img src="qr.svg" alt="Scan to get Kivo on the App Store"></a></section>
+</main>
+<footer><a href="legal/community.html">Community rules</a><a href="legal/privacy.html">Privacy</a><a href="legal/terms.html">Terms</a><a href="support.html">Help</a></footer>
+<script src="site.js?v=4"></script>
+</body></html>
