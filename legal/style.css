@@ -1,13 +1,14 @@
-:root { --ink:#0B0B0C; --bone:#EFEBE4; --blue:#2B33FF; --grey:#6B6862; }
+:root { --ink:#fff; --bone:#05060d; --blue:#ff6a52; --grey:#a5abc8; color-scheme: dark; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bone); color: var(--ink); font: 17px/1.55 -apple-system, "Hanken Grotesk", system-ui, sans-serif; }
 main { max-width: 760px; margin: 0 auto; padding: 40px 22px 80px; }
-h1 { font-size: 44px; line-height: 1.05; letter-spacing: -0.02em; margin: 8px 0 6px; }
-h2 { font-size: 24px; margin: 36px 0 8px; }
+h1, h2 { font-family: system-ui, -apple-system, sans-serif; font-stretch: 150%; font-variation-settings: "wdth" 150; font-weight: 800; }
+h1 { font-size: 40px; line-height: 1.05; letter-spacing: -0.02em; margin: 8px 0 6px; }
+h2 { font-size: 21px; margin: 36px 0 8px; }
 h3 { font-size: 18px; margin: 22px 0 6px; }
 a { color: var(--blue); }
-.draft { background: #FFE9A8; border: 1px solid #E5C35C; padding: 10px 14px; border-radius: 12px; font-size: 15px; }
+.draft { background: #1b2040; border: 1px solid #3a4068; padding: 10px 14px; border-radius: 12px; font-size: 15px; }
 .meta { color: var(--grey); font-size: 15px; }
 nav a { margin-right: 14px; font-weight: 600; text-decoration: none; }
 table { border-collapse: collapse; width: 100%; font-size: 15px; }
-td, th { border-top: 1px solid #D8D2C8; padding: 8px 6px; text-align: left; vertical-align: top; }
+td, th { border-top: 1px solid #262c50; padding: 8px 6px; text-align: left; vertical-align: top; }

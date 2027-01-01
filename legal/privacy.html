@@ -19,7 +19,7 @@
 <p>Kivo is run by the developer of Kivo (the seller named on Kivo's App Store page), postal address available on request by email ("we"). We are the controller of the personal data described here. Contact: <a href="mailto:arthamjuvariwala@gmail.com">arthamjuvariwala@gmail.com</a>.</p>
 
 <h2>Private crews: what we can and can't see</h2>
-<p>Messages, polls, plans, RSVPs, photos, voice notes, game moves, shared files and live locations in your crews, plans and chats are encrypted on your phone before they are sent, using the open MLS standard (RFC 9420). Our servers store and forward this encrypted data but don't have the keys to read it. The only copies that can be read are on the phones of the people in that crew.</p>
+<p>Messages, polls, plans, RSVPs, photos, videos, voice notes, game moves, shared files and live locations in your crews, plans and chats are encrypted on your phone before they are sent, using the open MLS standard (RFC 9420). Our servers store and forward this encrypted data but don't have the keys to read it. The only copies that can be read are on the phones of the people in that crew.</p>
 <p>To make the service work, our servers still see some information about you ("metadata"):</p>
 <ul>
 <li>Your account: your Apple account identifier and the email address Apple shares with us (often a private relay address), or, if you sign in with Google, your Google account identifier, email address and name.</li>
@@ -27,7 +27,7 @@
 <li>Which crews and plans you belong to, how many people are in them, and when people joined or left.</li>
 <li>When you send something, to which crew, and roughly how big it is.</li>
 <li>If you schedule a message: that there is one, which crew it's for and when it goes out. Not what it says.</li>
-<li>If you share a drop: when its encrypted photo has to be deleted.</li>
+<li>If you share a drop: when its encrypted photo or video has to be deleted.</li>
 <li>Your IP address and device type when your phone connects, and your push notification token.</li>
 <li>When you start a crew call, our server learns which crew, who started the call and when, whether it’s a video call and the call ID. Each phone registers an Apple push token with our server. We use it to send an incoming call alert through Apple with the crew and call IDs, the video setting and the caller’s display name. The crew name stays on the phone. Information about who joins or leaves and the connection details travel in encrypted crew messages. Our server can’t read them. Audio and video go directly between phones. We don’t record calls. The phones in a call learn each other’s IP addresses. Google and Cloudflare operate the public STUN servers that help each phone find its public address, so they also see your IP address when you join a call.</li>
 <li>Your friends list and the people you block.</li>
@@ -54,12 +54,13 @@
 <tr><td>Purchases (from Apple), older versions only</td><td>Honouring a Kivo Plus subscription</td><td>Contract</td></tr>
 <tr><td>IP address and basic request logs</td><td>Security, preventing abuse, rate limiting</td><td>Legitimate interest</td></tr>
 </table>
-<p>Location: Kivo uses your location in three cases, and only when you choose it. While a plan is live you can share where you are with that plan's members, and stop at any time. With "Meet me here" you send one crew one spot; it doesn't follow you, you can take it back, and every phone forgets it after 3 hours. Both are encrypted so we can't see them. In Places, if you tap Show me, your phone asks Apple Maps what's near you; we never receive it. Looking up a place or an address, showing a map and naming a spot use Apple Maps, so Apple receives what you type or the spot shown, under Apple's privacy policy.</p>
-<p>Camera filters: while a filter is on, your phone finds the faces in the picture so the filter lands in the right spot. That happens on your phone only. Nothing about a face is saved, sent to us or used to recognise anyone.</p>
-<p>Camera, photos and microphone are only used when you choose to take or share a photo, record a voice note, or join a call. "Free tonight" is something you turn on yourself; it shares your note with the crews you pick, not where you are, and ends by itself at 4 in the morning.</p>
+<p>Camera filters: to place a hat or bend a face, your phone looks for faces in the picture and measures where the eyes, nose and mouth are. This happens on your phone, only while a filter is on. Kivo doesn't recognise who anyone is, and the measurements are never saved or sent. Only the finished photo or video is shared, and only when you send it. In a video call your phone draws the filter before the picture is sent, so the others only get the finished picture.</p>
+<p>Your photo: you can use a photo of yourself instead of your drawn face. It is encrypted and sent in the chats you have with one friend each and, if you choose "Friends and crews", to everyone in your crews, including people who join later. If you are under 18 the choice starts on "Only friends". Anyone else and our servers don't get it. You can change this or switch it off at any time; the other phones then go back to the drawn face, though someone could have taken a screenshot. A photo a crew picks for itself is seen by that crew only.</p>
+<p>Bringing streaks: if you pick a screenshot of a friends list, your phone reads the names and numbers in it. The picture isn't sent or saved. Names you choose to keep waiting for stay on your phone for up to 60 days.</p>
+<p>Location: Kivo uses your location in three cases, and only when you choose it. In Places, your phone asks Apple Maps what is near you; Kivo's servers and your friends don't get that location, and Kivo doesn't save it. While a plan is live you can share where you are with that plan's members, and stop at any time. With "Meet me here" you send one crew one spot; it doesn't follow you, you can take it back, and every phone forgets it after 3 hours. Both are encrypted so we can't see them. Looking up a place or an address, showing a map and naming a spot use Apple Maps, so Apple receives what you type or the spot shown, under Apple's privacy policy. Camera, photos and microphone are only used when you choose to take or share a photo or video, record a voice note, or join a call. For a video in the camera, the microphone is on only while you hold the button. "Free tonight" is something you turn on yourself; it shares your note with the crews you pick, not where you are, and ends by itself at 4 in the morning.</p>
 
 <h2>Reports about private crews</h2>
-<p>Because we can't read private crews, we can't scan them. If you report a message, your phone sends that message and the 10 before it to our safety team (if you report a photo or a drop, a smaller copy of that photo too), encrypted so only the safety team can open it. Nobody else in the crew is told who reported.</p>
+<p>Because we can't read private crews, we can't scan them. If you report a message, your phone sends that message and the 10 before it to our safety team (if you report a photo or a drop, a smaller copy of that photo too, or the first picture of a video; if you report a person who shows you a photo of themselves, that photo), encrypted so only the safety team can open it. Nobody else in the crew is told who reported.</p>
 
 <h2>Who we share data with</h2>
 <ul>
@@ -74,7 +75,7 @@
 <h2>How long we keep it</h2>
 <ul>
 <li>Encrypted messages on our servers: deleted 30 days after they were sent (your phone keeps its own copy).</li>
-<li>Drops: the encrypted photo is deleted from our servers about 24 hours after you share it, and Kivo removes it from the crew's phones. Someone in your crew could still take a screenshot or a picture of their screen; if Kivo notices a screenshot, it tells you.</li>
+<li>Drops: the encrypted photo or video is deleted from our servers about 24 hours after you share it, and Kivo removes it from the crew's phones. Someone in your crew could still take a screenshot or a picture of their screen; if Kivo notices a screenshot, it tells you.</li>
 <li>Scheduled messages: until they go out or you cancel them, then like other messages.</li>
 <li>Public events: deleted 30 days after they end.</li>
 <li>Your encrypted backup: until you replace it or delete your account.</li>
